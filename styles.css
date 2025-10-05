@@ -1,0 +1,111 @@
+body {
+  font-size: 18px;
+  color: #2D3748;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  margin: 0;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main aside"
+    "footer footer";
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  grid-area: header;
+  background-color: #63B3ED;
+  color: #FFFFFF;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+header img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+}
+
+main {
+  grid-area: main;
+}
+
+aside {
+  grid-area: aside;
+}
+
+footer {
+  grid-area: footer;
+  background-color: #2C5282;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  font-size: 36px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2 {
+  font-size: 32px;
+  color: #48BB78;
+}
+
+.meta {
+  color: #718096;
+}
+
+article img {
+  width: 220px;
+  height: auto;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Floats the images */
+.float-left {
+  float: left;
+  margin-right: 15px;
+}
+
+.float-right {
+  float: right;
+  margin-left: 15px;
+}
+
+/* Clears the float after each article */
+article::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+
+.about {
+  background-color: #E2E8F0;
+  padding: 10px;
+}
+
+.social h3, .archives h3 {
+  color: #48BB78;
+}
+
+.about h3 {
+  color: #000000;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.social a, .archives a {
+  color: #4299E1;
+  text-decoration: none;
+}
